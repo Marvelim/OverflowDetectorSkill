@@ -1,0 +1,9 @@
+build/
+.gradle/
+.runtime/
+output/
+benchmarks/jars/
+.DS_Store
+.idea/
+.vscode/
+*.iml
